@@ -19,6 +19,16 @@ This project focuses on designing a Business Intelligence prototype to support A
 - **Data Visualization:** Power BI, DAX
 - **Analytics:** Python, forecasting models
 - **Data Modeling:** Data Warehouse, Fact Constellation Schema
+## Project Screenshots
+
+### Data Warehouse Architecture
+![Data Warehouse](images/data-warehouse-schema.png)
+
+### ETL Workflow
+![ETL Workflow](images/etl-workflow.png)
+
+### Power BI Dashboard
+![Power BI Dashboard](images/power-bi-overview.png)
 
 ## Key Achievements
 
